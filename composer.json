@@ -1,0 +1,12 @@
+{
+    "name": "tatjana/task-test-project",
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../task-manager-library"
+        }
+    ],
+    "require": {
+        "tatjana/task-manager": "@dev"
+    }
+}
